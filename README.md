@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(store): memoize spatial metrics calculation on item updates -->
 <!-- commit-log: style(toolbar): add subtle drop-shadows and icon badge indicators -->
 <!-- commit-log: fix(raycaster): handle nested group traversal when picking complex meshes -->
+<!-- commit-log: perf(lighting): optimize shadow map bias to prevent shadow acne artifacts -->
