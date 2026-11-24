@@ -138,3 +138,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(builder): ensure wall height accurately updates cutaway perspective -->
 <!-- commit-log: feat(camera): add smooth spherical coordinate clamping for camera orbit -->
 <!-- commit-log: test(builder): verify perimeter calculation formula for non-square rooms -->
+<!-- commit-log: refactor(store): memoize spatial metrics calculation on item updates -->
