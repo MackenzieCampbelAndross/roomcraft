@@ -154,3 +154,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(deps): audit three.js and zustand bundle footprint -->
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
 <!-- commit-log: release: bump version to v1.0.0 for stable production release -->
+<!-- commit-log: perf(render): optimize render loop idle cycles during static camera state -->
