@@ -157,3 +157,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(render): optimize render loop idle cycles during static camera state -->
 <!-- commit-log: feat(materials): add roughness and metalness presets for glass and brick -->
 <!-- commit-log: test(store): verify duplicate item offsets position to prevent exact overlap -->
+<!-- commit-log: docs(readme): add interactive keybinding and control guide -->
