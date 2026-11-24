@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(export): add formatted markdown table formatting for inventory list -->
 <!-- commit-log: style(sidebar): improve tab focus rings and range slider thumb styling -->
 <!-- commit-log: docs(architecture): document Three.js scene hierarchy and coordinate system -->
+<!-- commit-log: test(lighting): verify directional light position coordinates across presets -->
