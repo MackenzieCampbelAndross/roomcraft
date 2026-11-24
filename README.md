@@ -148,3 +148,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(lighting): verify directional light position coordinates across presets -->
 <!-- commit-log: refactor(catalog): add default dimension types to catalog template schemas -->
 <!-- commit-log: fix(properties): clamp rotation angle between 0 and 360 degrees in UI -->
+<!-- commit-log: perf(scene): dispose geometry buffers on room dimension resize -->
