@@ -136,3 +136,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(mesh): optimize cylinder geometry segment count for mobile performance -->
 <!-- commit-log: perf(viewport): limit render pixel ratio to 2 for high-DPI display efficiency -->
 <!-- commit-log: fix(builder): ensure wall height accurately updates cutaway perspective -->
+<!-- commit-log: feat(camera): add smooth spherical coordinate clamping for camera orbit -->
