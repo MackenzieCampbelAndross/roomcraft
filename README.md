@@ -140,3 +140,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(builder): verify perimeter calculation formula for non-square rooms -->
 <!-- commit-log: refactor(store): memoize spatial metrics calculation on item updates -->
 <!-- commit-log: style(toolbar): add subtle drop-shadows and icon badge indicators -->
+<!-- commit-log: fix(raycaster): handle nested group traversal when picking complex meshes -->
