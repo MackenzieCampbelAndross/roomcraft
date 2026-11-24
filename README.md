@@ -155,3 +155,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
 <!-- commit-log: release: bump version to v1.0.0 for stable production release -->
 <!-- commit-log: perf(render): optimize render loop idle cycles during static camera state -->
+<!-- commit-log: feat(materials): add roughness and metalness presets for glass and brick -->
