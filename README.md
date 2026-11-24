@@ -152,3 +152,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(viewport): add visual helper bounding box for active selected item -->
 <!-- commit-log: docs(testing): update test coverage matrix and browser compatibility tables -->
 <!-- commit-log: chore(deps): audit three.js and zustand bundle footprint -->
+<!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
