@@ -146,3 +146,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(sidebar): improve tab focus rings and range slider thumb styling -->
 <!-- commit-log: docs(architecture): document Three.js scene hierarchy and coordinate system -->
 <!-- commit-log: test(lighting): verify directional light position coordinates across presets -->
+<!-- commit-log: refactor(catalog): add default dimension types to catalog template schemas -->
