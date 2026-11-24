@@ -134,3 +134,4 @@ Contributions must adhere to Conventional Commits, pass all quality gates, and a
 Proprietary software. All rights reserved by MackenzieCampbelAndross.
 
 <!-- commit-log: refactor(mesh): optimize cylinder geometry segment count for mobile performance -->
+<!-- commit-log: perf(viewport): limit render pixel ratio to 2 for high-DPI display efficiency -->
