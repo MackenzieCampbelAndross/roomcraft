@@ -151,3 +151,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(scene): dispose geometry buffers on room dimension resize -->
 <!-- commit-log: feat(viewport): add visual helper bounding box for active selected item -->
 <!-- commit-log: docs(testing): update test coverage matrix and browser compatibility tables -->
+<!-- commit-log: chore(deps): audit three.js and zustand bundle footprint -->
