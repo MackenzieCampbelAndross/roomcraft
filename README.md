@@ -150,3 +150,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(properties): clamp rotation angle between 0 and 360 degrees in UI -->
 <!-- commit-log: perf(scene): dispose geometry buffers on room dimension resize -->
 <!-- commit-log: feat(viewport): add visual helper bounding box for active selected item -->
+<!-- commit-log: docs(testing): update test coverage matrix and browser compatibility tables -->
